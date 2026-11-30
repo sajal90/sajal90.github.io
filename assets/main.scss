@@ -3,13 +3,55 @@
 @import "minima";
 
 body {
-  background-color: #fcfaf2; /* A soft, warm yellowish-paper color */
-  color: #333333;            /* Dark grey text instead of harsh pure black */
+  background-color: #1e1d1a;
+  color: #d8d2c4;
 }
 
-/* Ensure the header and footer blend seamlessly */
 .site-header, .site-footer {
-  border-top: 1px solid #e8e3d3;
-  border-bottom: 1px solid #e8e3d3;
-  background-color: #fcfaf2;
+  background-color: #1e1d1a;
+  border-top: 1px solid #3a372f;
+  border-bottom: 1px solid #3a372f;
 }
+
+.site-title, .site-title:visited,
+.site-nav .page-link {
+  color: #e6dfcf;
+}
+
+/* Links */
+a { color: #e0a96d; }
+a:visited { color: #b8a0d0; }
+a:hover { color: #f5efe0; }
+
+/* Secondary text, quotes, tables */
+.post-meta, small, blockquote, .footer-col-wrapper {
+  color: #9c9585;
+}
+blockquote { border-left-color: #3a372f; }
+table { color: #d8d2c4; border-color: #3a372f; }
+table tr:nth-child(even) { background-color: #252420; }
+table th { background-color: #2b2924; border-color: #3a372f; }
+table td { border-color: #3a372f; }
+
+/* Code blocks and inline code */
+pre, code,
+.highlight,
+.highlighter-rouge .highlight {
+  background-color: #141310;
+  border-color: #3a372f;
+  color: #d8d2c4;
+}
+.highlight pre, .highlight code { border: 0; }
+
+/* Syntax colors that stay readable on dark */
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs { color: #7d776a; }
+.highlight .k, .highlight .kc, .highlight .kd, .highlight .kp,
+.highlight .kr, .highlight .o, .highlight .ow { color: #e0a96d; }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb,
+.highlight .sc, .highlight .sd, .highlight .se, .highlight .sh,
+.highlight .si, .highlight .sx { color: #a8c98a; }
+.highlight .m, .highlight .mf, .highlight .mh, .highlight .mi,
+.highlight .mo, .highlight .il { color: #d98c8c; }
+.highlight .nf, .highlight .nc, .highlight .kt, .highlight .ne { color: #8fb8d9; }
+.highlight .nt, .highlight .na, .highlight .nb, .highlight .nv,
+.highlight .no, .highlight .nn, .highlight .gp, .highlight .gh { color: #8fb8d9; }
